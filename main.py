@@ -23,3 +23,7 @@ def index():
         time1 = datetime.now()
         return render_template('index.html',name=name1,time=time1,news_items=news_items.values())
 
+@app.route('/news/<id>/')
+def show_news_item(id):
+    news_items = news_items[id]
+    return render_template('news_item.html',news_item)
