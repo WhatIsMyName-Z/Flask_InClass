@@ -9,5 +9,5 @@ app = Flask(__name__)
 def index():
         name1 = 'Banpot'
         time1 = datetime.now()
-        return render_template('index.html',name=name1,time1=time)
+        return render_template('index.html',name=name1,time=time1)
 
