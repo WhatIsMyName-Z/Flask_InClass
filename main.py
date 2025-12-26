@@ -7,5 +7,5 @@ app = Flask(__name__)
 def hello_world():
         return "<p>Hello, World!</p>"
 @app.route("/hello/")
-def hello_world1():
+def index():
     return 'Hi my name is someone'
