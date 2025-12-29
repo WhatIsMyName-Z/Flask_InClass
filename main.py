@@ -33,12 +33,6 @@ def show_news_item(id):
                                            ,body=news_item['body']
                                            )
 
-@app.route('/news/create/',methods=['POST'])
-def create_news_item():
-    item=new_news_item(request.form['title'],request.form['body'])
-    news_items[item['id']]=item
-    return (url_for('index'))
-
 def new_news_item(title, body):
         new_id = max(news_items.keys()) + 1
         return {
@@ -46,3 +40,9 @@ def new_news_item(title, body):
                                     'title': title,
                                             'body': body
                                                 }
+@app.route('/news/create/',methods=['POST'])
+def create_news_item():
+    item=new_news_item(request.form['title'],request.form['body'])
+    news_items[item['id']]=item
+    return (url_for('index'))
+
